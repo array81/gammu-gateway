@@ -1,0 +1,27 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "SMS Gammu Gateway verbinden",
+                "data": {
+                    "host": "IP-Adresse",
+                    "port": "Port",
+                    "username": "Benutzername",
+                    "password": "Passwort",
+                    "scan_interval_signal": "Intervall für die Signalstärkemessung (Sekunden)",
+                    "scan_interval_sms": "Intervall für die SMS-Abfrage (mindestens 10 s)"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen. Prüfe IP-Adresse, Port und Zugangsdaten."
+        }
+    },
+    "entity": {
+        "button": {
+            "reset_modem": {
+                "name": "Modem zurücksetzen"
+            }
+        }
+    }
+}
